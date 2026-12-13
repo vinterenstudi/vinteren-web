@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vinteren Studio · Bağımsız mobil oyun stüdyosu</title>
-<meta name="description" content="Vinteren Studio, sıcak ve akılda kalan mobil oyunlar yapan bağımsız bir stüdyo. Oyunlarımız: Bayram Sabahı, HookGeo, AXISSPLIT ve Girl Math.">
+<meta name="description" content="Vinteren Studio, sıcak ve akılda kalan mobil oyunlar yapan bağımsız bir stüdyo. Oyunlarımız: Bayram Sabahı, HookGeo, AXISSPLIT, DeckFort ve Girl Math.">
 <meta property="og:title" content="Vinteren Studio">
-<meta property="og:description" content="Sıcak, akılda kalan mobil oyunlar. Bayram Sabahı · HookGeo · AXISSPLIT · Girl Math">
+<meta property="og:description" content="Sıcak, akılda kalan mobil oyunlar. Bayram Sabahı · HookGeo · AXISSPLIT · DeckFort · Girl Math">
 <meta property="og:image" content="https://vinteren.studio/assets/vinteren-logo.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/favicon.png">
@@ -37,7 +37,7 @@ section{padding:70px 0;border-top:1px solid var(--line)}
 h2{font-size:clamp(26px,3.4vw,36px);margin:0 0 8px;letter-spacing:-.01em}
 .sub{color:var(--mut);margin:0 0 34px}
 .game{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:36px;margin-bottom:26px;overflow:hidden}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 .mini{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column}
 .mini .mi{width:72px;height:72px;border-radius:17px;box-shadow:0 8px 22px rgba(0,0,0,.35);margin-bottom:14px}
 .mini h3{margin:0;font-size:21px}.mini small{color:var(--mut);font-size:13px}
@@ -49,7 +49,7 @@ h2{font-size:clamp(26px,3.4vw,36px);margin:0 0 8px;letter-spacing:-.01em}
 .game.bs{background:linear-gradient(135deg,#2a0f17,#182024 60%)}
 .ghead{display:flex;align-items:center;gap:16px;margin-bottom:14px}
 .ghead img,.ghead .gi{width:76px;height:76px;border-radius:18px;flex:none;box-shadow:0 8px 24px rgba(0,0,0,.35)}
-.gi{display:flex;align-items:center;justify-content:center;font-weight:900;font-size:26px;color:#fff;background:linear-gradient(135deg,#2f8fd8,#1b4f86)}
+.mi.gi,.gi{display:flex;align-items:center;justify-content:center;font-weight:900;font-size:26px;color:#fff;background:linear-gradient(135deg,#2f8fd8,#1b4f86)}
 .ghead h3{margin:0;font-size:26px}
 .ghead small{color:var(--mut);display:block;font-size:14px}
 .game p{color:#d3dde2;margin:0 0 14px}
@@ -147,24 +147,31 @@ body.en [data-l="tr"]{display:none!important}
       <h3>HookGeo</h3><small data-l="tr">Bulmaca · Android, iOS</small><small data-l="en">Puzzle · Android, iOS</small>
       <p data-l="tr">Tek dokunuşla oynanan, fizik tabanlı minimal bir istifleme oyunu. Kancanın salınımını izle, doğru anda bırak, kuleni olabildiğince yükselt. Meydan Okuma, Kum Havuzu ve Yıldırım modları.</p>
       <p data-l="en">A one-tap, physics-based minimalist stacking game. Watch the hook swing, drop at the perfect moment and build as high as you can. Challenge, Sandbox and Blitz modes.</p>
-      <div class="badges"><a class="badge" href="https://play.google.com/store/apps/details?id=com.vinterenstudio.hookgeo" target="_blank" rel="noopener">Google Play</a><a class="badge" data-appstore="hookgeo" href="#" target="_blank" rel="noopener">App Store</a><a class="tag" href="privacy.html#hookgeo"><span data-l="tr">Gizlilik</span><span data-l="en">Privacy</span></a></div>
+      <div class="badges"><a class="badge" href="https://play.google.com/store/apps/details?id=com.vinterenstudio.hookgeo" target="_blank" rel="noopener">Google Play</a><a class="badge" data-appstore="hookgeo" href="https://apps.apple.com/tr/app/hookgeo/id6760311808" target="_blank" rel="noopener">App Store</a><a class="tag" href="privacy.html#hookgeo"><span data-l="tr">Gizlilik</span><span data-l="en">Privacy</span></a></div>
     </article>
     <article class="mini" id="axissplit">
       <img class="mi" src="https://play-lh.googleusercontent.com/5twdluKiSUNRFwjli6tdR7PLO8UFUMlDxhB0oa6PTp6MHHcveR7dDeb0pPIT24SK9rVJe0ctrEufXoOFxxg20Q=w240-h480" alt="AXISSPLIT ikonu" loading="lazy">
       <h3>AXISSPLIT</h3><small data-l="tr">Refleks · Android, iOS</small><small data-l="en">Reflex · Android, iOS</small>
       <p data-l="tr">Merkezde dur, gelen geometrik şekilleri testerenle böl, bombaları savuştur. Hız arttıkça hassas kesimlerle puan topla ve küresel sıralamada yüksel.</p>
       <p data-l="en">Hold the center, slice incoming shapes with your saw and deflect the bombs. Score with precise cuts as the speed ramps up and climb the global leaderboard.</p>
-      <div class="badges"><a class="badge" href="https://play.google.com/store/apps/details?id=com.vinterenstudio.axissplit" target="_blank" rel="noopener">Google Play</a><a class="badge" data-appstore="axissplit" href="#" target="_blank" rel="noopener">App Store</a><a class="tag" href="privacy.html#axissplit"><span data-l="tr">Gizlilik</span><span data-l="en">Privacy</span></a></div>
+      <div class="badges"><a class="badge" href="https://play.google.com/store/apps/details?id=com.vinterenstudio.axissplit" target="_blank" rel="noopener">Google Play</a><a class="badge" data-appstore="axissplit" href="https://apps.apple.com/tr/app/axissplit/id6765481283" target="_blank" rel="noopener">App Store</a><a class="tag" href="privacy.html#axissplit"><span data-l="tr">Gizlilik</span><span data-l="en">Privacy</span></a></div>
     </article>
     <article class="mini" id="girl-math">
       <img class="mi" src="https://play-lh.googleusercontent.com/hfPo-qKxfr-jG_lCyI7CMRPVDFnQA5y2tddHFESFOkhllL5iQB73Z2a6pidFh9fWFY4jZ4WTVdz0nSJgHzrBsg=w240-h480" alt="Girl Math ikonu" loading="lazy">
-      <h3>Girl Math</h3><small data-l="tr">Finans · Android, iOS</small><small data-l="en">Finance · Android, iOS</small>
+      <h3>Girl Math</h3><small data-l="tr">Finans · Android</small><small data-l="en">Finance · Android</small>
       <p data-l="tr">Harcamalarını, bütçeni ve birikim hedeflerini eğlenceli bir dille takip et. İstek listesi, kumbara, hatırlatıcılar, ana ekran widget’ları ve kişiselleştirilebilir temalar.</p>
       <p data-l="en">Track spending, budgets and savings goals in a playful tone. Wish lists, a piggy bank, reminders, home-screen widgets and personal themes.</p>
-      <div class="badges"><a class="badge" href="https://play.google.com/store/apps/details?id=com.girlmath.app" target="_blank" rel="noopener">Google Play</a><a class="badge" data-appstore="girlmath" href="#" target="_blank" rel="noopener">App Store</a><a class="tag" href="privacy.html#girl-math"><span data-l="tr">Gizlilik</span><span data-l="en">Privacy</span></a></div>
+      <div class="badges"><a class="badge" href="https://play.google.com/store/apps/details?id=com.girlmath.app" target="_blank" rel="noopener">Google Play</a><a class="tag" href="privacy.html#girl-math"><span data-l="tr">Gizlilik</span><span data-l="en">Privacy</span></a></div>
+    </article>
+    <article class="mini" id="deckfort">
+      <div class="mi gi" style="background:linear-gradient(135deg,#6a3df0,#1d1450)">DF</div>
+      <h3>DeckFort Tower Defense</h3><small data-l="tr">Strateji · iOS</small><small data-l="en">Strategy · iOS</small>
+      <p data-l="tr">Kule savunmasıyla rogue-lite deste kurmayı birleştiren bir strateji oyunu. Kart çekerek savunma hattını kur, 15 farklı kule ve 80’den fazla kart kombinasyonuyla Çekirdeği geometrik düşman akınlarına karşı koru. Her kayıp, bir sonraki denemede daha güçlü bir deste demek.</p>
+      <p data-l="en">A strategy game that blends tower defense with rogue-lite deck building. Draw cards to build your defense, then protect the Core from waves of geometric enemies with 15 towers and 80+ card combinations. Every loss makes your next deck stronger.</p>
+      <div class="badges"><a class="badge" href="https://apps.apple.com/tr/app/deckfort-tower-defense-td/id6761398585" target="_blank" rel="noopener">App Store</a><a class="tag" href="privacy.html#deckfort"><span data-l="tr">Gizlilik</span><span data-l="en">Privacy</span></a></div>
     </article>
   </div>
-  <p class="more"><a href="https://play.google.com/store/apps/dev?id=6055278880800138536" target="_blank" rel="noopener"><span data-l="tr">Google Play’deki tüm uygulamalarımız →</span><span data-l="en">All our apps on Google Play →</span></a></p>
+  <p class="more"><a href="https://play.google.com/store/apps/dev?id=6055278880800138536" target="_blank" rel="noopener">Google Play</a> · <a href="https://apps.apple.com/tr/developer/omer-cuvenoglu/id1883775760" target="_blank" rel="noopener">App Store</a></p>
 </div></section>
 
 <section id="hakkinda"><div class="wrap">
@@ -182,7 +189,7 @@ body.en [data-l="tr"]{display:none!important}
   <h2><span data-l="tr">İletişim</span><span data-l="en">Contact</span></h2>
   <p class="sub" data-l="tr">Destek, öneri ve iş birlikleri için:</p>
   <p class="sub" data-l="en">For support, feedback and partnerships:</p>
-  <a class="mail" href="mailto:lydens.studio@gmail.com">lydens.studio@gmail.com</a>
+  <a class="mail" href="mailto:support@vinteren.studio">support@vinteren.studio</a>
 </div></section>
 
 <footer><div class="wrap">
