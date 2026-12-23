@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vinteren Studio · Bağımsız mobil oyun stüdyosu</title>
-<meta name="description" content="Vinteren Studio, sıcak ve akılda kalan mobil oyunlar yapan bağımsız bir stüdyo. Oyunlarımız: Bayram Sabahı, HookGeo, AXISSPLIT, DeckFort ve Girl Math.">
+<meta name="description" content="Vinteren Studio, sıcak ve akılda kalan mobil oyunlar yapan bağımsız bir stüdyo. Oyunlarımız: Bayram Sabahı, Sipariş Notu, HookGeo, AXISSPLIT, DeckFort ve Girl Math.">
 <meta property="og:title" content="Vinteren Studio">
-<meta property="og:description" content="Sıcak, akılda kalan mobil oyunlar. Bayram Sabahı · HookGeo · AXISSPLIT · DeckFort · Girl Math">
+<meta property="og:description" content="Sıcak, akılda kalan mobil oyunlar. Bayram Sabahı · Sipariş Notu · HookGeo · AXISSPLIT · DeckFort · Girl Math">
 <meta property="og:image" content="https://vinteren.studio/assets/vinteren-logo.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/favicon.png">
@@ -47,6 +47,9 @@ h2{font-size:clamp(26px,3.4vw,36px);margin:0 0 8px;letter-spacing:-.01em}
 .more{text-align:center;margin-top:26px}.more a{text-decoration:none}
 @media (max-width:900px){.grid3{grid-template-columns:1fr}}
 .game.bs{background:linear-gradient(135deg,#2a0f17,#182024 60%)}
+.game.sn{background:linear-gradient(135deg,#0c2b27,#182024 60%)}
+.game.sn .feat li:before{background:#3cc2ae}
+.soon-tag{display:inline-block;margin-left:8px;padding:2px 9px;border-radius:999px;background:#ffd23f;color:#1a1208;font-size:11px;font-weight:800;letter-spacing:.04em;vertical-align:middle}
 .ghead{display:flex;align-items:center;gap:16px;margin-bottom:14px}
 .ghead img,.ghead .gi{width:76px;height:76px;border-radius:18px;flex:none;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 .mi.gi,.gi{display:flex;align-items:center;justify-content:center;font-weight:900;font-size:26px;color:#fff;background:linear-gradient(135deg,#2f8fd8,#1b4f86)}
@@ -138,6 +141,39 @@ body.en [data-l="tr"]{display:none!important}
       <img src="assets/bs-soru.jpg" alt="Bayram Sabahı: halanın soruları" loading="lazy">
       <img src="assets/bs-map.jpg" alt="Bayram Sabahı: mahalle haritası" loading="lazy">
       <img src="assets/bs-life70.jpg" alt="Bayram Sabahı: 70 yaşında bayram" loading="lazy">
+    </div>
+  </article>
+
+  <article class="game sn" id="siparis-notu">
+    <div>
+      <div class="ghead"><img src="assets/siparis-notu-icon.png" alt="Sipariş Notu ikonu"><div><h3>Sipariş Notu <span class="soon-tag"><span data-l="tr">YAKINDA</span><span data-l="en">COMING SOON</span></span></h3><small><span data-l="tr">iOS ve Android · yakında</span><span data-l="en">iOS and Android · coming soon</span></small></div></div>
+      <div data-l="tr">
+        <p>Emre’nin kirası var ve tek bir motosikleti. İstanbul sokaklarında sipariş taşırken müşterinin yazdığı notu iyi oku: “Zile basmayın, bebek uyuyor”, “Köpek var ama ısırmaz”, “Üçüncü kat, asansör bozuk”. Yemeği sıcak götür, doğru kapıyı çal, yıldızları topla.</p>
+        <ul class="feat">
+          <li>Yüzlerce farklı sipariş notu ve her kapıda başka bir karar</li>
+          <li>Ana yol mu, ara sokak mı? Trafik, yayalar, köprü, tünel ve dağ yolu</li>
+          <li>Haftalık kira, ipuçları, rozetler ve garajda 9 farklı motosiklet</li>
+          <li>Para biriktir, kurye ofisini devral, kendi firmanın patronu ol</li>
+        </ul>
+      </div>
+      <div data-l="en">
+        <p>Emre has rent to pay and one motorbike. Deliver orders through the streets of Istanbul and read each customer’s note carefully: “Don’t ring, the baby is asleep”, “There’s a dog but it doesn’t bite”, “Third floor, the lift is broken”. Keep the food hot, knock on the right door and collect the stars.</p>
+        <ul class="feat">
+          <li>Hundreds of different order notes, a new decision at every door</li>
+          <li>Main road or back street? Traffic, pedestrians, bridges, tunnels and mountain roads</li>
+          <li>Weekly rent, tips, badges and 9 different bikes in your garage</li>
+          <li>Save up, take over the courier office and become the boss of your own company</li>
+        </ul>
+      </div>
+      <div class="badges">
+        <span class="badge soon">App Store · <span data-l="tr">Yakında</span><span data-l="en">Coming soon</span></span>
+        <span class="badge soon">Google Play · <span data-l="tr">Yakında</span><span data-l="en">Coming soon</span></span>
+      </div>
+    </div>
+    <div class="shots">
+      <img src="assets/sn-menu.jpg" alt="Sipariş Notu: ana menü" loading="lazy">
+      <img src="assets/sn-ride.jpg" alt="Sipariş Notu: İstanbul trafiğinde teslimat" loading="lazy">
+      <img src="assets/sn-door.jpg" alt="Sipariş Notu: kapıda notu oku" loading="lazy">
     </div>
   </article>
 
