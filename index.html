@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vinteren Studio · Bağımsız mobil oyun stüdyosu</title>
-<meta name="description" content="Vinteren Studio, sıcak ve akılda kalan mobil oyunlar yapan bağımsız bir stüdyo. Oyunlarımız: Bayram Sabahı, Sipariş Notu, HookGeo, AXISSPLIT, DeckFort ve Girl Math.">
+<meta name="description" content="Vinteren Studio, sıcak ve akılda kalan mobil oyunlar yapan bağımsız bir stüdyo. Oyunlarımız: Bayram Sabahı, Sipariş Notu, HookGeo, AXISSPLIT, DeckFort ve Girl Math. Yakında: Ejder Avcısı, Simit Kapan ve Buz Adası.">
 <meta property="og:title" content="Vinteren Studio">
 <meta property="og:description" content="Sıcak, akılda kalan mobil oyunlar. Bayram Sabahı · Sipariş Notu · HookGeo · AXISSPLIT · DeckFort · Girl Math">
 <meta property="og:image" content="https://vinteren.studio/assets/vinteren-logo.jpg">
@@ -44,8 +44,15 @@ h2{font-size:clamp(26px,3.4vw,36px);margin:0 0 8px;letter-spacing:-.01em}
 .mini p{color:#cbd6dc;font-size:15px;margin:12px 0 18px;flex:1}
 .mini .badge{padding:8px 12px;font-size:13px}
 .badge[href="#"]{display:none}
+.subh{font-size:23px;margin:44px 0 18px}
+.next{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nx{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.nx img{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover}
+.nx>div{padding:20px 22px 22px}.nx h3{margin:0;font-size:21px}.nx small{color:var(--mut);font-size:14px}.nx p{color:#cbd6dc;font-size:15px;margin:10px 0 0}
+#kar{position:fixed;inset:0;width:100%;height:100%;z-index:4;pointer-events:none}
+#kart{font:inherit;color:var(--mut);background:none;border:1px solid var(--line);border-radius:999px;padding:5px 14px;cursor:pointer}#kart:hover{color:var(--ac2)}#kart[hidden]{display:none}
 .more{text-align:center;margin-top:26px}.more a{text-decoration:none}
-@media (max-width:900px){.grid3{grid-template-columns:1fr}}
+@media (max-width:900px){.grid3,.next{grid-template-columns:1fr}}
 .game.bs{background:linear-gradient(135deg,#2a0f17,#182024 60%)}
 .game.sn{background:linear-gradient(135deg,#0c2b27,#182024 60%)}
 .game.sn .feat li:before{background:#3cc2ae}
@@ -146,7 +153,7 @@ body.en [data-l="tr"]{display:none!important}
 
   <article class="game sn" id="siparis-notu">
     <div>
-      <div class="ghead"><img src="assets/siparis-notu-icon.png" alt="Sipariş Notu ikonu"><div><h3>Sipariş Notu <span class="soon-tag"><span data-l="tr">YAKINDA</span><span data-l="en">COMING SOON</span></span></h3><small><span data-l="tr">iOS ve Android · yakında</span><span data-l="en">iOS and Android · coming soon</span></small></div></div>
+      <div class="ghead"><img src="assets/siparis-notu-icon.png" alt="Sipariş Notu ikonu"><div><h3>Sipariş Notu</h3><small><span data-l="tr">iOS · Android yakında</span><span data-l="en">iOS · Android soon</span></small></div></div>
       <div data-l="tr">
         <p>Emre’nin kirası var ve tek bir motosikleti. İstanbul sokaklarında sipariş taşırken müşterinin yazdığı notu iyi oku: “Zile basmayın, bebek uyuyor”, “Köpek var ama ısırmaz”, “Üçüncü kat, asansör bozuk”. Yemeği sıcak götür, doğru kapıyı çal, yıldızları topla.</p>
         <ul class="feat">
@@ -168,8 +175,9 @@ body.en [data-l="tr"]{display:none!important}
         </ul>
       </div>
       <div class="badges">
-        <span class="badge soon">App Store · <span data-l="tr">Yakında</span><span data-l="en">Coming soon</span></span>
+        <a class="badge" href="https://apps.apple.com/tr/app/id6852179671" target="_blank" rel="noopener">App Store</a>
         <span class="badge soon">Google Play · <span data-l="tr">Yakında</span><span data-l="en">Coming soon</span></span>
+        <a class="tag" href="privacy.html#siparis-notu"><span data-l="tr">Gizlilik</span><span data-l="en">Privacy</span></a>
       </div>
     </div>
     <div class="shots">
@@ -178,6 +186,32 @@ body.en [data-l="tr"]{display:none!important}
       <img src="assets/sn-door.jpg" alt="Sipariş Notu: kapıda notu oku" loading="lazy">
     </div>
   </article>
+
+  <h3 class="subh"><span data-l="tr">Yolda olanlar</span><span data-l="en">On the way</span></h3>
+  <div class="next">
+    <article class="nx" id="ejder-avcisi">
+      <img src="assets/ejder-avcisi.jpg" alt="Ejder Avcısı: Lav zindanında canavarlarla dövüşen avcı" width="880" height="550" loading="lazy">
+      <div><h3>Ejder Avcısı <span class="soon-tag"><span data-l="tr">YAKINDA</span><span data-l="en">COMING SOON</span></span></h3>
+      <small data-l="tr">Aksiyon RPG</small><small data-l="en">Action RPG</small>
+      <p data-l="tr">Karakterini yarat, on silahtan birini seç ve meşalelerle aydınlanan zindanlara in. Dört lanetli ejderi kurtar, küle dönen köyünü ayağa kaldır.</p>
+      <p data-l="en">Create your hero, pick one of ten weapons and descend into torch-lit dungeons. Free four cursed dragons and bring your burnt village back to life.</p></div>
+    </article>
+    <article class="nx" id="simit-kapan">
+      <img src="assets/simit-kapan.jpg" alt="Simit Kapan: Gün batımında Boğaz üzerinde uçan martı" width="880" height="550" loading="lazy">
+      <div><h3>Simit Kapan <span class="soon-tag"><span data-l="tr">YAKINDA</span><span data-l="en">COMING SOON</span></span></h3>
+      <small data-l="tr">Tek dokunuş</small><small data-l="en">One tap</small>
+      <p data-l="tr">Boğaz’ın üstünde aç bir martısın. Doğru anda bırak, duraktan durağa uç, yoldaki simitleri topla ve düşmeden yuvana taşı.</p>
+      <p data-l="en">You are a hungry seagull over the Bosphorus. Let go at the right moment, swing from stop to stop, grab the simits and carry them home.</p></div>
+    </article>
+    <article class="nx" id="buz-adasi">
+      <img src="assets/buz-adasi.jpg" alt="Buz Adası: Karla kaplı ada evi ve tarlalar" width="880" height="550" loading="lazy">
+      <div><h3>Buz Adası <span class="soon-tag"><span data-l="tr">YAKINDA</span><span data-l="en">COMING SOON</span></span></h3>
+      <small data-l="tr">Piksel çiftlik</small><small data-l="en">Pixel farm</small>
+      <p data-l="tr">Küçük bir adada tarlanı ek, buzu kır, balık tut, fırınını işlet. Kış gelince sürüye karşı koy, gemini tamamla ve Kış Kralı’yla yüzleş.</p>
+      <p data-l="en">Farm a tiny island, break the ice, go fishing and run a bakery. When winter comes, hold off the horde, finish your ship and face the Winter King.</p></div>
+    </article>
+  </div>
+  <h3 class="subh"><span data-l="tr">Diğer oyunlarımız</span><span data-l="en">More from us</span></h3>
 
   <div class="grid3">
     <article class="mini" id="hookgeo">
@@ -232,6 +266,7 @@ body.en [data-l="tr"]{display:none!important}
 
 <footer><div class="wrap">
   <span>© 2026 Vinteren Studio</span>
+  <button type="button" id="kart" hidden></button>
   <span><a href="privacy.html"><span data-l="tr">Gizlilik Politikası ve Kullanım Koşulları</span><span data-l="en">Privacy Policy &amp; Terms</span></a></span>
 </div></footer>
 <script>
@@ -243,6 +278,25 @@ body.en [data-l="tr"]{display:none!important}
   if(!l)l=(navigator.language||"tr").toLowerCase().indexOf("tr")===0?"tr":"en";
   set(l);
   document.querySelector(".lang").addEventListener("click",function(e){var v=e.target.getAttribute&&e.target.getAttribute("data-set");if(v)set(v)});
+})();
+</script>
+<script>
+/* Yılbaşı karı: her yıl 15 Aralık - 10 Ocak arası kendiliğinden yağar, sonra durur. */
+(function(){
+  var d=new Date(),m=d.getMonth(),g=d.getDate();if(!(m===11&&g>=15||m===0&&g<=10))return;
+  var c=document.createElement("canvas"),x=c.getContext("2d"),b=document.getElementById("kart"),W,H,k,P=[],on,raf=0,last=0;
+  c.id="kar";c.setAttribute("aria-hidden","true");
+  var az=matchMedia("(prefers-reduced-motion: reduce)").matches,q=null;try{q=localStorage.getItem("vs-kar")}catch(e){}
+  on=q?q==="1":!az;
+  function tane(y){var z=Math.random();return{x:Math.random()*W,y:y==null?Math.random()*H:y,r:.9+z*z*2.8,v:22+z*46,s:Math.random()*6.3,a:.35+z*.5}}
+  function boy(){k=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*k;c.height=H*k;x.setTransform(k,0,0,k,0,0);var n=Math.round(Math.min(130,W*H/9000));while(P.length<n)P.push(tane());P.length=n}
+  function ciz(t){raf=requestAnimationFrame(ciz);var dt=Math.min(.05,(t-last)/1000);last=t;x.clearRect(0,0,W,H);x.fillStyle="#fff";
+    for(var i=0;i<P.length;i++){var p=P[i];p.y+=p.v*dt;p.x+=Math.sin(t/1400+p.s)*p.v*.35*dt;if(p.y>H+5)P[i]=p=tane(-5);x.globalAlpha=p.a;x.beginPath();x.arc(p.x,p.y,p.r,0,6.3);x.fill()}}
+  function yaz(){b.hidden=false;b.innerHTML=on?'<span data-l="tr">Karı durdur</span><span data-l="en">Stop the snow</span>':'<span data-l="tr">Kar yağdır</span><span data-l="en">Let it snow</span>'}
+  function ayar(){cancelAnimationFrame(raf);if(on){if(!c.parentNode)document.body.appendChild(c);boy();last=performance.now();raf=requestAnimationFrame(ciz)}else if(c.parentNode)c.remove();yaz()}
+  addEventListener("resize",function(){if(on)boy()});
+  b.addEventListener("click",function(){on=!on;try{localStorage.setItem("vs-kar",on?"1":"0")}catch(e){}ayar()});
+  ayar();
 })();
 </script>
 </body>
